@@ -1,0 +1,70 @@
+[{
+  "_id": {
+    "$oid": "68ab5fc10e73957482064293"
+  },
+  "titulo": "Mortal Kombat 11",
+  "genero": "Pelea"
+},
+{
+  "_id": {
+    "$oid": "68ab5fc10e73957482064294"
+  },
+  "titulo": "Street Fighter V",
+  "genero": "Pelea"
+},
+{
+  "_id": {
+    "$oid": "68ab5fc10e73957482064295"
+  },
+  "titulo": "Tekken 7",
+  "genero": "Pelea"
+},
+{
+  "_id": {
+    "$oid": "68ab5fc10e73957482064296"
+  },
+  "titulo": "Call of Duty: Modern Warfare",
+  "genero": "Acción"
+},
+{
+  "_id": {
+    "$oid": "68ab5fc10e73957482064297"
+  },
+  "titulo": "Battlefield V",
+  "genero": "Acción"
+},
+{
+  "_id": {
+    "$oid": "68ab5fc10e73957482064298"
+  },
+  "titulo": "DOOM Eternal",
+  "genero": "Acción"
+},
+{
+  "_id": {
+    "$oid": "68ab5fc10e73957482064299"
+  },
+  "titulo": "The Legend of Zelda: Breath of the Wild",
+  "genero": "Aventura"
+},
+{
+  "_id": {
+    "$oid": "68ab5fc10e7395748206429a"
+  },
+  "titulo": "God of War",
+  "genero": "Acción"
+},
+{
+  "_id": {
+    "$oid": "68ab5fc10e7395748206429b"
+  },
+  "titulo": "Super Smash Bros. Ultimate",
+  "genero": "Pelea"
+},
+{
+  "_id": {
+    "$oid": "68ab5fc10e7395748206429c"
+  },
+  "titulo": "Assassin’s Creed Valhalla",
+  "genero": "Acción"
+}]

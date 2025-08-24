@@ -1,0 +1,70 @@
+[{
+  "_id": {
+    "$oid": "68ab61430e739574820642a0"
+  },
+  "titulo": "Cien años de soledad",
+  "genero": "Realismo mágico"
+},
+{
+  "_id": {
+    "$oid": "68ab61430e739574820642a1"
+  },
+  "titulo": "Don Quijote de la Mancha",
+  "genero": "Clásico"
+},
+{
+  "_id": {
+    "$oid": "68ab61430e739574820642a2"
+  },
+  "titulo": "1984",
+  "genero": "Distopía"
+},
+{
+  "_id": {
+    "$oid": "68ab61430e739574820642a3"
+  },
+  "titulo": "El señor de los anillos",
+  "genero": "Fantasía"
+},
+{
+  "_id": {
+    "$oid": "68ab61430e739574820642a4"
+  },
+  "titulo": "Harry Potter y la piedra filosofal",
+  "genero": "Fantasía"
+},
+{
+  "_id": {
+    "$oid": "68ab61430e739574820642a5"
+  },
+  "titulo": "Crónica de una muerte anunciada",
+  "genero": "Novela"
+},
+{
+  "_id": {
+    "$oid": "68ab61430e739574820642a6"
+  },
+  "titulo": "Juego de tronos",
+  "genero": "Fantasía"
+},
+{
+  "_id": {
+    "$oid": "68ab61430e739574820642a7"
+  },
+  "titulo": "El principito",
+  "genero": "Fábula"
+},
+{
+  "_id": {
+    "$oid": "68ab61430e739574820642a8"
+  },
+  "titulo": "It",
+  "genero": "Terror"
+},
+{
+  "_id": {
+    "$oid": "68ab61430e739574820642a9"
+  },
+  "titulo": "Drácula",
+  "genero": "Terror"
+}]

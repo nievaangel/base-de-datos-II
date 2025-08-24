@@ -1,0 +1,70 @@
+[{
+  "_id": {
+    "$oid": "68a65bbd57e1b67cd8f1f00b"
+  },
+  "nombre": "Sofia",
+  "edad": 22
+},
+{
+  "_id": {
+    "$oid": "68a65de257e1b67cd8f1f00d"
+  },
+  "nombre": "juan",
+  "edad": 28
+},
+{
+  "_id": {
+    "$oid": "68a65fa857e1b67cd8f1f00f"
+  },
+  "nombre": "Jose",
+  "edad": 23
+},
+{
+  "_id": {
+    "$oid": "68a65fa857e1b67cd8f1f010"
+  },
+  "nombre": "Matias",
+  "edad": 27
+},
+{
+  "_id": {
+    "$oid": "68a65fa857e1b67cd8f1f011"
+  },
+  "nombre": "Miguel",
+  "edad": 34
+},
+{
+  "_id": {
+    "$oid": "68a65fa857e1b67cd8f1f012"
+  },
+  "nombre": "AlejandroComilon",
+  "edad": 22
+},
+{
+  "_id": {
+    "$oid": "68a65fa857e1b67cd8f1f013"
+  },
+  "nombre": "David",
+  "edad": 18
+},
+{
+  "_id": {
+    "$oid": "68a65fa857e1b67cd8f1f014"
+  },
+  "nombre": "Ivan",
+  "edad": 19
+},
+{
+  "_id": {
+    "$oid": "68a661ee57e1b67cd8f1f01e"
+  },
+  "nombre": "pepe",
+  "edad": 20
+},
+{
+  "_id": {
+    "$oid": "68ab63cd0e739574820642ae"
+  },
+  "nombre": "Alex",
+  "edad": 19
+}]
